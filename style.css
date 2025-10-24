@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Gray-950: hsl(0, 0%, 17%);
+    --Gray-400: hsl(0, 0%, 58%);
+
+}
+
+body {
+    font-family: "Rubik", sans-serif;
+}
+
+h2,h4{
+    font-weight: 700;
+}
+
+.input-section{
+    background-image: url('/images/pattern-bg-desktop.png');
+    padding: 2rem  0 6rem;
+}
+
+h2{
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+input{
+    width: 300px;
+    padding: 8px;
+    border-radius: 10px 0 0  10px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+button{
+    background: var(--Gray-950);
+    cursor: pointer;
+    padding: 8px;
+    border: none;
+    border-radius: 0 10px 10px  0;
+    width: 30px;
+}
+
+.error-message{
+    color: red;
+    font-size: 14px;
+}
+
+.error{
+    border: 2px solid red ;
+   
+}
+
+.ip-info-con{
+    width: 800px;
+    margin: 0 auto;
+    display: flex;
+    box-shadow:1px 1px 1px 1px var(--Gray-400);
+    padding: 1rem;
+    border-radius: 5px;
+    background: white;
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 99;
+    align-items: start;
+    transition: all .1s ease;
+
+    display: none;
+}
+
+.ip-info-con div{
+    width: 200px;
+    padding: 1rem;
+    border-right: .1px solid var(--Gray-400);
+}
+
+.ip-info-con div p{
+    color: var(--Gray-400);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.ip-info-con div h3{
+    color: var(--Gray-950);
+    font-weight: 600;
+}
+
+#map{
+    width: 100%;
+    z-index: 98;
+    height: 430px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width:768px) {
+    .input-section{
+        /* padding-top: 5rem; */
+        padding-bottom: 12rem;
+    }
+
+    .ip-info-con{
+        flex-direction: column;
+        width: 90%;
+        
+    }
+
+    .ip-info-con div{
+        text-align: center;
+        border: none;
+        width: 100%;
+    }
+}
